@@ -8,7 +8,8 @@
     "render": "remotion render src/index.ts",
     "cortar": "node scripts/cortar.mjs",
     "referencia": "node scripts/referencia.mjs",
-    "exportar": "node scripts/exportar.mjs"
+    "exportar": "node scripts/exportar.mjs",
+    "revisar": "node scripts/revisar.mjs"
   },
   "dependencies": {
     "@fontsource/lilita-one": "6.0.0",
