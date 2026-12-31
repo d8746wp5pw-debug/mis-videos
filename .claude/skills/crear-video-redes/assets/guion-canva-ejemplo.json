@@ -1,0 +1,158 @@
+{
+ "video_title": "Duelo de aura 1 - Newton y Da Vinci en el ascensor",
+ "production_spec": {
+  "schema_version": 1,
+  "blueprint": {
+   "id": "generic",
+   "selection_reason": "No product format fits: this is an original entertainment short, a silent comic stare-down between two animated characters in one place, so the free film structure is used with five beats at 15 seconds."
+  },
+  "brief": {
+   "objective": "Entertain and stop the scroll: two historical geniuses trapped in an elevator compete in silence for who has more aura. Key message: pick your winner in the comments.",
+   "audience": "Spanish-speaking viewers aged 13 to 24 who enjoy animated edits and aura memes on their phone.",
+   "placement": "Vertical feed on TikTok, Reels, Facebook and YouTube Shorts, often watched with sound on and looping. Counters and titles are added later in editing.",
+   "subject": "Two original cartoon characters, comic fictional versions of the historical figures Isaac Newton and Leonardo da Vinci, designed from scratch and unrelated to any existing film, series or game.",
+   "verified_claims": [
+    "Isaac Newton is associated with the law of universal gravitation.",
+    "Leonardo da Vinci drew designs for flying machines."
+   ],
+   "call_to_action": "none on screen; a voting question is added later in editing"
+  },
+  "output": {
+   "aspect_ratio": "9:16",
+   "duration_seconds": 15,
+   "resolution": "768p"
+  },
+  "visual_direction": {
+   "concept": "A deadpan stare-down that escalates absurdly inside a tiny elevator. Neither man speaks or blinks. Each answers the other with one quiet, impossible show of genius: an apple that falls upward, then mechanical wings that open. The rivalry peaks as light surrounds both of them, and it is undone when the doors open on someone far more imposing.",
+   "setting": "A small modern elevator car seen from inside: brushed steel walls with soft teal reflections, two sliding steel doors at the back, a waist-high steel handrail, a glowing square ceiling panel, a dark rubber floor. Plain walls with no signs and no lettering. The car is just wide enough for two people.",
+   "look": "Polished 3D animated feature film look with stylised proportions: large expressive eyes, strong eyebrows, sculpted hair, softly shaded skin, rich fabric weave. Teal steel background against crimson on one man and deep blue on the other. Cool overhead light with warm golden and electric blue glows later. High contrast, crisp silhouettes, faces large in the frame.",
+   "continuity": "Newton always stands on the left, Da Vinci always on the right, facing each other in profile or three-quarter view. Faces, hair, beard and clothes stay identical in every shot. The apple belongs only to Newton, the brass wings only to Da Vinci. Once opened, the wings stay open. The doors are closed from the first shot until the last one."
+  },
+  "storyboard": [
+   {
+    "id": "stare",
+    "start_ms": 0,
+    "end_ms": 3000,
+    "intention": "Hook: two instantly readable rivals, nose to nose in a tiny space.",
+    "framing": "Tight two-shot at eye level, Newton in profile on the left and Da Vinci in profile on the right, their faces filling most of the vertical frame, the steel doors between them.",
+    "action": "The steel doors finish sliding shut behind them. Both men slowly narrow their eyes at each other and end completely still, deadpan, nose to nose.",
+    "camera_movement": "Slow push-in toward the space between their faces.",
+    "lighting": "Cool even light from the square ceiling panel, soft teal bounce from the steel walls, small bright highlights in the eyes.",
+    "reference_ids": [
+     "newton",
+     "davinci"
+    ],
+    "dialogue": "",
+    "transition": "cut"
+   },
+   {
+    "id": "apple",
+    "start_ms": 3000,
+    "end_ms": 6000,
+    "intention": "Newton's first strike: gravity obeys him.",
+    "framing": "Close three-quarter shot of Newton from chest to the top of his hair, slightly below eye level, his open palm with a red apple in the lower part of the frame.",
+    "action": "Newton keeps staring ahead without looking at the apple. The red apple rises slowly from his open palm and ends floating motionless beside his face as he lifts one eyebrow.",
+    "camera_movement": "Locked-off.",
+    "lighting": "Same cool ceiling light, with a faint warm golden glow growing from the apple onto his cheek.",
+    "reference_ids": [
+     "newton"
+    ],
+    "dialogue": "",
+    "transition": "cut"
+   },
+   {
+    "id": "wings",
+    "start_ms": 6000,
+    "end_ms": 9000,
+    "intention": "Da Vinci answers with something bigger.",
+    "framing": "Medium three-quarter shot of Da Vinci from the waist to above his cap, slightly below eye level, steel walls close on both sides.",
+    "action": "Da Vinci stays deadpan. Folded brass and canvas mechanical wings unfold from his back, rib by rib, and end fully open, touching both elevator walls.",
+    "camera_movement": "Slow pull-back that makes room for the wings.",
+    "lighting": "Same cool ceiling light, with a faint electric blue glow along the brass ribs of the wings.",
+    "reference_ids": [
+     "davinci"
+    ],
+    "dialogue": "",
+    "transition": "cut"
+   },
+   {
+    "id": "clash",
+    "start_ms": 9000,
+    "end_ms": 12000,
+    "intention": "Peak: both auras fill the elevator at once.",
+    "framing": "Low-angle two-shot from the floor looking up, Newton on the left with the floating apple, Da Vinci on the right with open wings, both faces fully visible.",
+    "action": "Golden light swirls up around Newton and electric blue light swirls up around Da Vinci, lifting their hair and coats. The two lights meet in the middle and end pressed against each other in a bright vertical line.",
+    "camera_movement": "Slow rise from low angle toward their faces.",
+    "lighting": "The ceiling panel dims, leaving golden light on the left half and electric blue light on the right half, reflected in the steel.",
+    "reference_ids": [
+     "newton",
+     "davinci"
+    ],
+    "dialogue": "",
+    "transition": "cut"
+   },
+   {
+    "id": "door",
+    "start_ms": 12000,
+    "end_ms": 15000,
+    "intention": "Payoff: someone with even more presence arrives and both lose their cool.",
+    "framing": "Frontal medium shot at eye level toward the doors, Newton at the left edge and Da Vinci at the right edge, the doorway centred between them.",
+    "action": "The glowing lights go out. The steel doors slide open on bright white light, revealing the still silhouette of a regal ancient Egyptian queen with a tall crown. Both men turn their heads to her and end with wide eyes and dropped jaws.",
+    "camera_movement": "Locked-off.",
+    "lighting": "Strong soft white backlight pouring through the open doorway, both men lit along the edges, the queen a dark clean silhouette.",
+    "reference_ids": [
+     "newton",
+     "davinci"
+    ],
+    "dialogue": "",
+    "transition": "cut"
+   }
+  ],
+  "reference_images": [
+   {
+    "id": "newton",
+    "role": "presenter",
+    "subject_kind": "fictional",
+    "description": "Original 3D cartoon version of Isaac Newton, designed from scratch as the character on the left.",
+    "preserve_details": [
+     "long wavy silver hair to the shoulders, parted in the middle",
+     "long narrow face, sharp nose, thick dark eyebrows",
+     "crimson long coat with small gold buttons and white neck cloth",
+     "slim, tall build"
+    ],
+    "source": {
+     "kind": "generate",
+     "image_prompt": "Full-body character portrait of an original 3D animated feature film character, a comic version of a seventeenth-century English scientist in his forties. Tall slim build, long narrow face, sharp nose, thick dark eyebrows, large heavy-lidded brown eyes with a deadpan expression, long wavy silver hair to the shoulders parted in the middle. He wears a long crimson coat with small gold buttons, a white neck cloth, dark breeches, white stockings and black buckled shoes. He stands upright facing the viewer in three-quarter view, one hand open at waist height holding a shiny red apple. Whole figure and feet in frame, plain light grey background, soft studio light from the upper left, softly shaded skin, detailed fabric weave. Original design, one character only, no lettering."
+    }
+   },
+   {
+    "id": "davinci",
+    "role": "presenter_2",
+    "subject_kind": "fictional",
+    "description": "Original 3D cartoon version of Leonardo da Vinci, designed from scratch as the character on the right.",
+    "preserve_details": [
+     "very long wavy white beard and long white hair",
+     "broad face, round nose, bushy white eyebrows",
+     "soft deep blue velvet cap and deep blue Renaissance robe with bronze trim",
+     "folded brass and canvas mechanical wings on his back"
+    ],
+    "source": {
+     "kind": "generate",
+     "image_prompt": "Full-body character portrait of an original 3D animated feature film character, a comic version of an Italian Renaissance inventor in his sixties. Stocky broad build, broad face, round nose, bushy white eyebrows, large heavy-lidded green eyes with a deadpan expression, very long wavy white beard to the chest and long white hair. He wears a soft deep blue velvet cap, a deep blue Renaissance robe with bronze trim, a brown leather belt and brown leather boots. On his back he carries folded mechanical wings made of brass ribs and cream canvas. He stands upright facing the viewer in three-quarter view with his arms crossed. Whole figure and feet in frame, plain light grey background, soft studio light from the upper left, softly shaded skin, detailed velvet texture. Original design, one character only, no lettering."
+    }
+   }
+  ],
+  "audio": {
+   "mode": "none",
+   "music": "Original instrumental, dark hybrid phonk-inspired beat, about 120 BPM in 4/4. Low sustained bass and sparse ticks during the stare, a deep hit when the apple floats, a heavier hit when the wings open, full distorted bass and drums peaking when the lights clash, then an abrupt stop when the doors open.",
+   "ambience": "Elevator hum, metal doors sliding shut at the start, a soft shimmer as the apple rises, brass clicks and canvas snaps as the wings unfold, rushing energy in the clash, then one elevator chime and doors sliding open in near silence."
+  },
+  "constraints": [
+   "Nobody speaks.",
+   "No captions, numbers, letters, signs, logos or watermarks anywhere in the frame.",
+   "The two men never touch and there is no blood or weapon; the duel is only attitude and light.",
+   "All characters are original designs and do not resemble characters from existing films, anime or games.",
+   "Both men keep the same side of the frame, face and clothes in every shot."
+  ]
+ }
+}

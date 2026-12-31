@@ -19,6 +19,10 @@
 - `salida/`: videos terminados.
 - `publicaciones/`: títulos, textos y etiquetas de cada video.
 
+## Habilidad de Claude
+
+`.claude/skills/crear-video-redes/` guarda todo el proceso: idea, animación, edición, textos, Buffer y control. En una sesión de Claude Code con este repositorio, pide "produce el siguiente video".
+
 ## Instalar en otra computadora
 
 Necesitas Node 22 o más nuevo y Python 3.10 o más nuevo.
