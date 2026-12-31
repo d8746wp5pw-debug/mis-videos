@@ -1,0 +1,24 @@
+{
+  "name": "mis-videos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "cortar": "node scripts/cortar.mjs",
+    "referencia": "node scripts/referencia.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.553",
+    "ffmpeg-static": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.553"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}
