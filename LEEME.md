@@ -4,6 +4,7 @@
 |---|---|---|
 | Animar (vista previa) | Remotion | `npm run studio` |
 | Exportar la animación | Remotion | `npm run render -- Vertical salida/video.mp4` |
+| Exportar listo para redes | Remotion y FFmpeg | `npm run exportar -- Video01-Banderas 01-banderas` |
 | Cortar y guardar | FFmpeg | `npm run cortar -- material/clip.mp4 0:05 0:20 intro` |
 | Bajar y ver una referencia | yt-dlp | `npm run referencia -- "ENLACE"` |
 
@@ -16,6 +17,7 @@
 - `public/`: imágenes, clips y música que usa la animación.
 - `referencias/`: videos de referencia y su hoja de cuadros.
 - `salida/`: videos terminados.
+- `publicaciones/`: títulos, textos y etiquetas de cada video.
 
 ## Instalar en otra computadora
 
