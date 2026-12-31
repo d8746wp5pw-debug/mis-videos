@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Centro de mando de videos</title>
+<meta name="claude:search" content="Plan y panel de control para un canal de entretenimiento juvenil en TikTok, Instagram, Facebook y YouTube. Reúne el análisis de tendencias y duraciones, la guía para crear las cuentas y una lista de videos donde se anotan vistas y retención para saber qué formato repetir o parar. Página amarilla con títulos gruesos; también calendario de contenido o tablero de métricas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17140c);--ink:light-dark(#1a160a,#fbf3d9);--sol:light-dark(#ffd91a,#4a3d00);--red:light-dark(#d01c25,#ff7a78);--soft:light-dark(#fff6c9,#262012);--line:light-dark(#1a160a33,#fbf3d933)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.08;margin:0 0 14px;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:22px}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+.sol{background:var(--sol)}.soft{background:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 44px}
+p{max-width:68ch;margin:0 0 14px}li{margin-bottom:8px;max-width:68ch}ul,ol{padding-left:22px;margin:0 0 14px}
+a{color:inherit;text-underline-offset:3px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--ink)}
+nav a{flex:none;color:var(--bg);text-decoration:none;font-weight:800;padding:10px 12px}
+.row{margin-bottom:12px}.row div:first-child{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.bar{height:20px;background:var(--ink);border-radius:3px;margin-top:4px}.bar.h{background:var(--red)}
+.small{font-size:14px}.big{font-size:34px;margin:0}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:8px 18px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);font-weight:800;cursor:pointer}
+button.main{background:var(--ink);color:var(--bg)}
+input,select,textarea{width:100%;min-height:44px;padding:8px 10px;border:2px solid var(--line);border-radius:8px;background:var(--bg)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+label{display:block;font-weight:600;font-size:14px}
+.v{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:14px 4px;background:none;font-weight:400}
+.v b{font-weight:800}.v span{font-size:14px}.v .r{text-align:right}
+.ver{font-weight:800}.ok{color:var(--red)}
+dialog{width:min(680px,calc(100vw - 20px));max-height:92vh;overflow:auto;border:3px solid var(--ink);border-radius:14px;background:var(--bg);color:var(--ink);padding:20px}
+dialog::backdrop{background:#000a}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:14px}
+fieldset{border:0;border-top:2px solid var(--line);padding:10px 0 0;margin:0 0 8px}legend{font-weight:800;padding-right:10px}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+#msg{font-weight:800;min-height:1.5em}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:800;font-size:18px;min-height:32px}details[open] summary{margin-bottom:10px}
+</style></head><body>
+<nav aria-label="Secciones"><a href="#plan">Plan</a><a href="#control">Control</a><a href="#duracion">Duración</a><a href="#tendencias">Tendencias</a><a href="#cuentas">Crear cuentas</a><a href="#reglas">Reglas</a><a href="#fuentes">Fuentes</a></nav>
+
+<section class="band sol" id="plan"><div class="in two">
+<div><h1>Una marca, tres formatos, 30 días de prueba</h1>
+<p>Público: jóvenes de 13 a 24 años, con videos aptos para toda la familia. Cada video se publica en TikTok, Reels, Facebook y Shorts. Al terminar los 12 primeros, nos quedamos con el formato que gane.</p>
+<ol><li><b>Duelos de aura.</b> Newton contra Da Vinci, con personajes propios.</li><li><b>Adivina en 3 segundos.</b> Retos con cuenta regresiva.</li><li><b>Mini historias.</b> "En este pueblo todos… menos yo", con muñecos originales de bloques.</li></ol></div>
+<div><h3>La pista que da tu referencia de TikTok</h3><p class="small">Los 5 videos más vistos entre los 60 últimos de @benitoeditzz, en millones de vistas. En rojo, los de personajes históricos.</p><div id="top"></div>
+<p class="small">Tema deducido de sus etiquetas. Medido el 31 de diciembre de 2026.</p></div>
+</div></section>
+
+<section class="band" id="control"><div class="in">
+<h2>Control: qué repetir y qué parar</h2>
+<p>Toca un video para cambiar su estado o anotar sus números. Anótalos siempre a los 7 días de publicar, para que la comparación sea justa.</p>
+<div id="formatos" class="two"></div>
+<p id="msg" role="status">Cargando tus videos…</p>
+<div class="act"><button class="main" id="nuevo">Agregar video</button><button id="copiar">Copiar resumen para Claude</button></div>
+<div class="g" style="margin-top:16px;max-width:420px"><label>Mostrar<select id="filtro"><option value="">Todos</option><option>Idea</option><option>En producción</option><option>Publicado</option></select></label></div>
+<div id="lista"></div>
+<p class="small" style="margin-top:16px"><b>Cómo decide.</b> Divide las vistas de cada publicación entre la mediana de esa misma red. Un formato con 1,5 o más se repite; entre 0,7 y 1,5 se ajusta el inicio; por debajo de 0,7 se para. No opina hasta tener 4 videos medidos del formato. Son umbrales nuestros, no de las plataformas.</p>
+</div></section>
+
+<section class="band soft" id="duracion"><div class="in">
+<h2>Haz los cortos de 30 a 40 segundos</h2>
+<div class="two"><div><p>Es la duración de tu referencia: 48 de sus 60 últimos videos duran entre 30 y 40 segundos, con mediana de 38. Como casi todos duran igual, el salto de 453 mil vistas (su mediana) a 11,3 millones no lo explica la duración. Lo más probable es que pese el tema.</p>
+<p>Los estudios no coinciden en una cifra única:</p><ul>
+<li><b>TikTok:</b> de 15 a 30 segundos logra más interacción (Socialinsider). Más de 60 segundos alcanza a 43% más personas que 30 a 60 (Buffer). Los que pasan de 100 millones de vistas duran 22 segundos de mediana (Revid).</li>
+<li><b>Reels:</b> de 45 a 60 segundos (Socialinsider); los de 3 minutos o más pierden alcance (Buffer).</li>
+<li><b>Shorts:</b> entre 25 y 45 segundos, según guías de terceros.</li></ul></div>
+<div><h3>En YouTube, los largos</h3><p class="small">Duración mediana, en minutos, del 25% más visto de cada muestra (40 a 50 videos).</p><div id="largos"></div><p class="small">Son vistas acumuladas, no solo de este mes.</p></div></div>
+</div></section>
+
+<section class="band" id="tendencias"><div class="in">
+<h2>Lo que mueve a los jóvenes ahora</h2>
+<div class="two">
+<div><h3>Aura</h3><p>"Farmear aura" fue de lo más buscado del año en México, con unos 202 millones de vistas en TikTok hasta agosto. Lo usamos en los duelos.</p></div>
+<div><h3>Roblox</h3><p>En diciembre lideran Anime Pixel Legends y Steal An Egg; Brookhaven, Blox Fruits y Adopt Me siguen arriba. Las historias animadas en español pasan de 30 millones de vistas.</p></div>
+<div><h3>Adivinanzas</h3><p>"Adivina el país sin vocales" lleva 13,6 millones y "Adivina 150 banderas en 3 segundos", 11,1 millones. Es el formato más fácil de producir con nuestras herramientas.</p></div>
+<div><h3>Retos de 24 horas</h3><p>Alejo Igoa tiene una mediana de 18 millones de vistas en sus 40 últimos videos. Funciona, pero exige grabar con personas y presupuesto: lo dejamos para después.</p></div>
+<div><h3>México en YouTube 2026</h3><p>Fer Jalil encabezó los creadores. Entre los temas: el Mundial, KATSEYE, The Backrooms y Michael Jackson.</p></div>
+<div><h3>Lo que caduca rápido</h3><p>Los sonidos y chistes de moda duran poco. Usamos la tendencia como tema de un video, nunca como identidad del canal.</p></div>
+</div>
+<h3 style="margin-top:20px">Tus cuatro referencias</h3>
+<ul><li><b>TikTok, @benitoeditzz:</b> 38 segundos, 11,3 millones de vistas y 2,3 millones de me gusta. Imitamos el duelo, no los clips de anime.</li>
+<li><b>YouTube, BabyBus:</b> es una canción infantil. Sus videos más vistos rondan los 30 minutos. Es público de preescolar, distinto al tuyo.</li>
+<li><b>Instagram, @danta.sdiogo, y Facebook, bluezroblox:</b> no pude verlos; ambas redes rechazaron la lectura sin iniciar sesión. Mándame capturas o los videos.</li></ul>
+</div></section>
+
+<section class="band soft" id="cuentas"><div class="in">
+<h2>Crea las cuentas en este orden</h2>
+<p>Las abre un adulto, con su fecha de nacimiento real. Usa el mismo nombre, foto y descripción en todas. Los menús pueden cambiar un poco de nombre.</p>
+<details open><summary>Antes de empezar: correo y nombre</summary><ol><li>Crea un correo solo para la marca y activa la verificación en dos pasos.</li><li>Elige un nombre corto y busca que esté libre en las cuatro redes. Propuestas: Modo Aura, Reta 3, Cuadro Loco.</li><li>Guarda las contraseñas en un gestor. No las escribas en esta página ni en el chat.</li><li>Descripción sugerida: "Duelos, retos y mini historias. Video nuevo martes, jueves y sábado."</li></ol></details>
+<details><summary>Instagram</summary><ol><li>Regístrate con el correo de la marca.</li><li>En Configuración, cambia a cuenta profesional y elige Creador, categoría Entretenimiento.</li><li>Pon foto, descripción y verificación en dos pasos.</li><li>Revisa Estado de la cuenta cada semana: ahí avisa si el contenido no se recomienda.</li></ol></details>
+<details><summary>Facebook</summary><ol><li>Desde tu perfil personal, crea una Página con el nombre de la marca, categoría Entretenimiento.</li><li>Vincúlala con Instagram.</li><li>Programa las dos redes desde Meta Business Suite.</li><li>En el Panel profesional, abre Monetización y muestra tu interés. El programa funciona por invitación.</li></ol></details>
+<details><summary>TikTok</summary><ol><li>Regístrate con el correo de la marca y verifica el teléfono.</li><li>Déjala como cuenta personal de creador. La cuenta de empresa limita la música disponible.</li><li>Activa la verificación en dos pasos.</li><li>Sube y programa desde TikTok Studio.</li><li>Para cobrar por vistas: 18 años, 10.000 seguidores, 100.000 vistas en 30 días y videos originales de más de un minuto. Comprueba en TikTok Studio si tu país está incluido; las fuentes no coinciden sobre México.</li></ol></details>
+<details><summary>YouTube</summary><ol><li>Entra con el correo de la marca y crea el canal con su nombre e identificador.</li><li>Verifica el teléfono para usar miniaturas propias y videos largos.</li><li>En YouTube Studio, Configuración, Canal, elige país y define la audiencia video por video.</li><li>Nuestros videos van como "no creado para niños" solo si de verdad se dirigen a mayores de 13. Si uno es infantil, se marca como tal.</li><li>Para cobrar, desde el 1 de febrero de 2027 un canal nuevo necesita 8.000 horas vistas en un año o 20 millones de vistas de Shorts en 90 días. Por eso haremos videos largos desde el segundo mes.</li></ol></details>
+<details><summary>Rutina para cada publicación</summary><ol><li>Yo entrego el video, el título, la descripción y las etiquetas.</li><li>Tú lo subes sin marca de agua de otra red.</li><li>Eliges el sonido dentro de cada aplicación, si el video lo necesita.</li><li>Respondes comentarios la primera hora.</li><li>A los 7 días anotas los números en Control.</li></ol></details>
+</div></section>
+
+<section class="band" id="reglas"><div class="in">
+<h2>Lo que puede tumbar las cuentas</h2>
+<div class="two"><div><h3>De 7 a 12 años es otro canal</h3><p>Estas redes piden 13 años o más. En YouTube, el contenido para niños pierde comentarios, campana de avisos y anuncios personalizados. Mezclarlo con el de jóvenes perjudica a los dos. Si lo quieres, haremos un canal infantil aparte cuando el primero funcione.</p></div>
+<div><h3>Copiar clips ajenos</h3><p>Instagram deja de recomendar cuentas que publican sobre todo material de otros. Facebook reduce su alcance y puede quitarles los ingresos. Anime, películas y música necesitan permiso: crearemos personajes y sonido propios.</p></div>
+<div><h3>Videos en serie sin alma</h3><p>YouTube no paga contenido repetitivo o hecho con plantilla y casi sin cambios. Cada video tendrá guion, remate y arte distintos.</p></div>
+<div><h3>Inteligencia artificial</h3><p>TikTok exige etiquetar el contenido realista hecho con IA. Lo marcaremos siempre que aplique.</p></div></div>
+</div></section>
+
+<section class="band sol" id="fuentes"><div class="in"><h2>Fuentes y límites</h2>
+<p>Las mediciones de canales son mías, con datos públicos del 31 de diciembre de 2026. Lo demás viene de resultados de búsqueda; no pude abrir cada página completa. No existe acceso a "todos" los videos en tendencia: esto es una muestra centrada en México y contenido en español.</p>
+<ul id="src" class="small"></ul></div></section>
+
+<dialog id="dlg" aria-labelledby="dt"><form id="f"><h3 id="dt">Video</h3>
+<div class="g"><label>Título<input id="titulo" required maxlength="120"></label></div>
+<div class="g"><label>Formato<select id="formato"><option>Duelo de aura</option><option>Adivina</option><option>Mini historia</option><option>Otro</option></select></label>
+<label>Estado<select id="estado"><option>Idea</option><option>En producción</option><option>Publicado</option></select></label>
+<label>Fecha<input id="fecha" type="date"></label><label>Segundos<input id="seg" type="number" min="1" inputmode="numeric"></label></div>
+<label>Gancho o notas<textarea id="nota" rows="3" maxlength="1500"></textarea></label>
+<p class="small" style="margin-top:14px">Números a los 7 días. Deja vacío lo que no tengas.</p><div id="redes"></div>
+<p id="err" role="alert" style="color:var(--red);font-weight:800"></p>
+<div class="act"><button class="main" id="guardar">Guardar</button><button type="button" id="cerrar">Cancelar</button><button type="button" id="borrar">Borrar</button></div></form></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const bars=(id,a,fmt)=>{const m=Math.max(...a.map(x=>x[1]));$(id).innerHTML=a.map(x=>`<div class="row"><div><span>${x[0]}</span><b>${fmt(x[1])}</b></div><div class="bar ${x[2]?'h':''}" style="width:${x[1]/m*100}%"></div></div>`).join('')};
+bars('top',[['Einstein y Newton',11.3,1],['Usopp, de One Piece',8],['Edison y Tesla',5,1],['Luffy contra Spiderman',3.9],['Van Gogh y Da Vinci',2.9,1]],n=>String(n).replace('.',','));
+bars('largos',[['Quizzes en español',14.6,1],['Retos de Alejo Igoa',18.5],['Animaciones de Roblox',18.1],['BabyBus',29.6]],n=>String(n).replace('.',','));
+$('src').innerHTML=[['YouTube: cambios del Programa de Socios en 2027','https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/'],['YouTube: audiencia y contenido para niños','https://support.google.com/youtube/answer/9527654?hl=es'],['YouTube: políticas de monetización','https://support.google.com/youtube/answer/1311392?hl=es'],['Instagram: creadores originales','https://creators.instagram.com/blog/rewarding-original-creators-on-instagram'],['Meta: creadores originales en Facebook','https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/'],['TikTok: contenido generado con IA','https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content'],['Metricool: programa de recompensas de TikTok','https://metricool.com/tiktok-creator-fund/'],['Kapwing: estadísticas de video corto 2026','https://www.kapwing.com/resources/short-form-video-statistics-tiktok-reels-and-shorts-by-the-numbers-in-2026/'],['Revid: duración por plataforma','https://www.revid.ai/blog/what-is-the-best-video-length'],['Zella: duración de Shorts, Reels y TikTok','https://zellahq.com/blog/how-long-should-a-tiktok-reel-or-short-be/'],['Fast Company México: tendencias virales de 2026','https://fastcompany.mx/2026/12/16/tendencias-virales-de-2026-mexico/'],['Merca2.0: lo más popular de YouTube México','https://www.merca20.com/youtube-revela-lo-mas-popular-de-2026-en-mexico-fer-jalil-peso-pluma-el-mundial-y-penitencia-dominan-las-tendencias/'],['Bloxism: juegos de Roblox más jugados','https://bloxism.com/charts'],['Referencia de TikTok','https://www.tiktok.com/@benitoeditzz/video/7721345657683922215']].map(x=>`<li><a href="${x[1]}">${x[0]}</a></li>`).join('');
+
+const R=[['tt','TikTok'],['ig','Instagram'],['fb','Facebook'],['yt','YouTube']],K=[['v','Vistas'],['r','Retención %'],['c','Compartidos'],['s','Seguidores nuevos']];
+$('redes').innerHTML=R.map(r=>`<fieldset><legend>${r[1]}</legend><div class="g">${K.map(k=>`<label>${k[1]}<input id="${r[0]}_${k[0]}" type="number" min="0" ${k[0]=='r'?'step="0.1"':''} inputmode="decimal"></label>`).join('')}</div></fieldset>`).join('');
+const ids=['titulo','formato','estado','fecha','seg','nota',...R.flatMap(r=>K.map(k=>r[0]+'_'+k[0]))];
+let db=null,vids=[],cur=null,arm=0;
+const med=a=>{a=[...a].sort((x,y)=>x-y);const n=a.length;return n?(a[(n-1)>>1]+a[n>>1])/2:0};
+const num=n=>Number(n).toLocaleString('es-MX');
+function scores(){const pub=vids.filter(v=>v.estado=='Publicado'),base={};
+ for(const [r] of R)base[r]=med(pub.map(v=>v.m?.[r]?.v).filter(x=>x!=null));
+ const s={};for(const v of pub){const a=R.map(([r])=>v.m?.[r]?.v!=null&&base[r]?v.m[r].v/base[r]:null).filter(x=>x!=null);if(a.length)s[v.id]=med(a)}return s}
+function verdict(f,s){const a=vids.filter(v=>v.formato==f&&s[v.id]!=null).map(v=>s[v.id]);
+ if(a.length<4)return{t:'Faltan datos',d:`${a.length} de 4 videos medidos`};
+ const x=med(a);return{t:x>=1.5?'Repetir':x>=.7?'Ajustar':'Parar',d:`${x.toFixed(1).replace('.',',')} veces la mediana, ${a.length} videos`}}
+const FF=['Duelo de aura','Adivina','Mini historia'];
+const day=d=>/^\d{4}-\d\d-\d\d$/.test(d||'')?new Date(d+'T12:00').toLocaleDateString('es-MX',{weekday:'short',day:'numeric',month:'short'}):'Sin fecha';
+function draw(){const s=scores();
+ $('formatos').innerHTML=FF.map(f=>{const v=verdict(f,s);return`<div><h3 style="margin-bottom:4px">${f}</h3><p class="big ok">${v.t}</p><p class="small">${v.d}</p></div>`}).join('');
+ const q=$('filtro').value,l=vids.filter(v=>!q||v.estado==q).sort((a,b)=>String(a.fecha||'9').localeCompare(String(b.fecha||'9')));
+ $('lista').innerHTML=l.map(v=>{const t=R.reduce((n,[r])=>n+(Number(v.m?.[r]?.v)||0),0);return`<button class="v" data-id="${esc(v.id)}"><b>${esc(v.titulo)}</b><span class="r ver">${esc(v.estado)}</span><span>${esc(v.formato)}${v.seg?', '+esc(v.seg)+' s':''}</span><span class="r">${esc(day(v.fecha))}${t?', '+num(t)+' vistas':''}</span></button>`}).join('')||(db?'<p>No hay videos aquí todavía.</p>':'')}
+function open(id,vals){const v=vids.find(x=>x.id==id)||{};cur=id||null;arm=0;$('borrar').textContent='Borrar';$('borrar').hidden=!id;$('err').textContent='';
+ $('dt').textContent=id?'Editar video':'Agregar video';
+ for(const i of ids){const[a,b]=i.split('_');$(i).value=vals?vals[i]??'':b?v.m?.[a]?.[b]??'':v[i]??({formato:FF[0],estado:'Idea',seg:35}[i]??'')}
+ if(!$('dlg').open)$('dlg').showModal()}
+$('lista').onclick=e=>{const b=e.target.closest('[data-id]');if(b)open(b.dataset.id)};
+$('nuevo').onclick=()=>open();$('cerrar').onclick=()=>$('dlg').close();$('filtro').onchange=draw;
+$('f').onsubmit=async e=>{e.preventDefault();if(!db){$('err').textContent='No hay conexión con tus datos. Recarga la página.';return}
+ const o={m:{}};for(const i of ids){const[a,b]=i.split('_'),x=$(i).value.trim();if(b){if(x!=='')(o.m[a]??={})[b]=Number(x)}else o[i]=i=='seg'?(x?Number(x):null):x}
+ $('guardar').disabled=true;try{await db.doc('videos/'+(cur||'v'+Date.now().toString(36))).set(o);$('dlg').close()}catch(x){$('err').textContent='No se guardó. Inténtalo de nuevo.'}$('guardar').disabled=false};
+$('borrar').onclick=async()=>{if(!arm){arm=1;$('borrar').textContent='Confirmar borrado';return}try{await db.doc('videos/'+cur).delete();$('dlg').close()}catch(x){$('err').textContent='No se pudo borrar.'}};
+$('copiar').onclick=async()=>{const s=scores(),t=['Resumen de control',...FF.map(f=>{const v=verdict(f,s);return`${f}: ${v.t} (${v.d})`}),...vids.filter(v=>v.estado=='Publicado').map(v=>`${v.fecha} | ${v.formato} | ${v.titulo} | ${v.seg||'?'} s | `+R.map(([r,n])=>v.m?.[r]?`${n}: `+K.map(k=>v.m[r][k[0]]!=null?`${k[1]} ${v.m[r][k[0]]}`:'').filter(Boolean).join(', '):'').filter(Boolean).join('; '))].join('\n');
+ try{await navigator.clipboard.writeText(t);$('msg').textContent='Resumen copiado. Pégalo en el chat.'}catch(x){$('msg').textContent='No se pudo copiar.'}};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>$('dlg').open?{id:cur,vals:Object.fromEntries(ids.map(i=>[i,$(i).value]))}:{});
+let pend=null;const start=d=>{if(d?.vals)pend=d};hot?.ready?hot.ready(start):start(hot?.data);
+draw();
+(async()=>{const slow=setTimeout(()=>{$('msg').textContent='Tus videos tardan en cargar. Si no aparecen, recarga la página.'},10000);
+ try{db=await window.claude?.use?.('db')||null}catch(x){}
+ if(!db){clearTimeout(slow);$('msg').textContent='El control solo funciona al abrir esta página en claude.ai con tu cuenta.';return}
+ db.collection('videos').onSnapshot(s=>{clearTimeout(slow);vids=s.docs.map(d=>({...d.data(),id:d.id}));$('msg').textContent='';draw();if(pend){const p=pend;pend=null;open(p.id,p.vals)}},()=>{clearTimeout(slow);$('msg').textContent='No se pudieron cargar tus videos. Recarga la página.'})})();
+}
+</script></body></html>
