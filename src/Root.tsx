@@ -1,6 +1,7 @@
 import {Composition} from 'remotion';
 import {Duelo, DURACION_DUELO} from './duelo/Duelo';
 import {type DatosDuelo, Duelo as DueloSerie, duracionDuelo} from './duelo/DueloSerie';
+import {type DatosPartido, duracionPartido, Partido} from './futbol/Partido';
 import {MiVideo} from './MiVideo';
 import {Banderas, DURACION} from './banderas/Banderas';
 
@@ -26,8 +27,23 @@ const mareaTronco: DatosDuelo = {
   cierre: ['¿O ganó la abuela?', 'Comenta A'],
 };
 
+// Los cortes son los del guion; se ajustan a los reales cuando llegue la escena.
+const abuelaPartido: DatosPartido = {
+  clip: 'futbol/abuela-partido.mp4', pulso: 'futbol/pulso-partido.mp3', escena: 450,
+  gancho: ['MINUTO 90.', 'FALTA UNO.'], finGancho: 86,
+  cortes: [90, 180, 270, 360], impacto: 300, gol: 335,
+  equipos: [{nombre: 'COMETAS', color: '#e8641b'}, {nombre: 'BÚHOS', color: '#6a35b0'}], antes: [5, 5], despues: [6, 5],
+  subtitulos: [
+    {desde: 20, hasta: 86, texto: '¡Nos falta un jugador!'},
+    {desde: 115, hasta: 176, texto: 'Ya terminé la sopa.'},
+    {desde: 205, hasta: 266, texto: '¿Quién es esa señora?'},
+  ],
+  cierre: {titulo: ['¿LA FICHAS', 'EN TU EQUIPO?'], opciones: [{texto: 'SÍ', color: '#1f8a4c'}, {texto: 'NO', color: '#d8443a'}], pie: 'Comenta y etiqueta al portero'},
+};
+
 export const Root = () => (
   <>
+    <Composition id="Especial-AbuelaPartido" component={Partido} width={1080} height={1920} fps={30} durationInFrames={duracionPartido(abuelaPartido)} defaultProps={abuelaPartido} />
     <Composition id="Especial-MareaTronco" component={DueloSerie} width={1080} height={1920} fps={30} durationInFrames={duracionDuelo(mareaTronco)} defaultProps={mareaTronco} />
     <Composition id="Video02-Duelo" component={Duelo} width={1080} height={1920} fps={30} durationInFrames={DURACION_DUELO} />
     <Composition id="Video01-Banderas" component={Banderas} width={1080} height={1920} fps={30} durationInFrames={DURACION} />
